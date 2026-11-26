@@ -2,7 +2,7 @@ import os #operating system
 import json #javascript object notation
 import datetime #ka te beje me daten dhe kohen
 import re #regular expression
-#paketa te gatshme ne python
+#paketa te gatshme prej python
 
 print(os.path.isfile('./module1.py'))
 for item in os.listdir('./'):
